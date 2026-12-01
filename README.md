@@ -1,4 +1,4 @@
-### Hi, I'm Nada 👋
+### Hi, I'm Neda 👋
 
 I'm a data engineer in İstanbul. I design data models and pipelines that keep history correct: slowly changing dimensions, incremental loads, backfills, and the tests that prove they work. I'm also doing an MSc in Data Science at Sabancı University (multilingual NLP) and building LLM agents that run on local hardware.
 
