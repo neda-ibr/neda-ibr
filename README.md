@@ -2,8 +2,6 @@
 
 I'm a data engineer in İstanbul. I design data models and pipelines that keep history correct: slowly changing dimensions, incremental loads, backfills, and the tests that prove they work. I'm also doing an MSc in Data Science at Sabancı University (multilingual NLP) and building LLM agents that run on local hardware.
 
-**At work** (Buluttan, weather intelligence and renewable-energy forecasting) I designed the plant metadata layer: one versioned (SCD Type 2) source of truth for 630+ wind, solar and hybrid units that 15+ pipelines read from. I also rebuilt our energy-market ingestion end to end on Google Cloud (BigQuery, Cloud Storage).
-
 ### Featured projects
 
 **[stripe-scd-pipeline](https://github.com/neda-ibr/stripe-scd-pipeline)** · Python, dbt, DuckDB<br>
